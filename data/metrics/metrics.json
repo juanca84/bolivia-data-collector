@@ -2536,5 +2536,23 @@
     "size_bytes": 74496,
     "changed": true,
     "success": true
+  },
+  {
+    "timestamp": "2026-12-16T15:21:15.752125-04:00",
+    "provider": "senamhi",
+    "endpoint": "diario",
+    "duration_ms": 1409.9,
+    "size_bytes": 33808,
+    "changed": true,
+    "success": true
+  },
+  {
+    "timestamp": "2026-12-16T15:21:15.757279-04:00",
+    "provider": "senamhi",
+    "endpoint": "ediario",
+    "duration_ms": 884.6,
+    "size_bytes": 74411,
+    "changed": true,
+    "success": true
   }
 ]
